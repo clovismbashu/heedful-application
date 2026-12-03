@@ -20,6 +20,7 @@ class DrowsinessDetector:
 
         self.ema_alpha = 0.25  # Exponential smoothing factor
         self.smoothed_ear = None
+        self.smoothed_fps = None
 
         # Blink tracking
         self.blink_count = 0
@@ -96,9 +97,16 @@ class DrowsinessDetector:
                 self.blink_start_time = None
 
         # Temporal Drowsiness Evaluation
+        # Convert the required duration into frames using the *measured* frame rate.
+        # Instantaneous FPS is noisy, so smooth it. Do not impose a high FPS floor:
+        # on slow machines (e.g. ~2-3 FPS) a 10 FPS floor turned "2 seconds" into ~8 seconds.
+        fps = max(1.0, min(60.0, float(fps)))
+        if self.smoothed_fps is None:
+            self.smoothed_fps = fps
+        else:
+            self.smoothed_fps = 0.1 * fps + 0.9 * self.smoothed_fps
         required_drowsy_sec = SETTINGS["temporal"]["drowsy_duration_sec"]
-        fps_clamped = max(10.0, min(60.0, fps))
-        required_drowsy_frames = max(10, int(required_drowsy_sec * fps_clamped))
+        required_drowsy_frames = max(3, int(round(required_drowsy_sec * self.smoothed_fps)))
 
         event_triggered = False
         if len(self.ear_buffer) >= 1:

@@ -91,3 +91,31 @@
 2026-11-26 09:28:16,544 | INFO     | DrowsinessMonitor | distraction_detector.py:216 | DISTRACTION DETECTED: Playing / Fidgeting
 2026-11-26 09:29:03,044 | INFO     | DrowsinessMonitor | mic_detector.py:122 | Microphone voice detector stopped.
 2026-11-26 09:29:03,067 | INFO     | DrowsinessMonitor | mic_detector.py:122 | Microphone voice detector stopped.
+2026-12-03 10:27:54,454 | INFO     | DrowsinessMonitor | exporter.py:50 | Initialized CSV Report: C:\Users\clovi\OneDrive\Desktop\heedful-application\reports\session_report_20261203_102754.csv
+2026-12-03 10:27:54,516 | INFO     | DrowsinessMonitor | mic_detector.py:122 | Microphone voice detector stopped.
+2026-12-03 10:34:09,448 | INFO     | DrowsinessMonitor | calibration.py:54 | Adaptive Calibration started.
+2026-12-03 10:34:09,451 | INFO     | DrowsinessMonitor | mic_detector.py:75 | Microphone voice detector started.
+2026-12-03 10:34:19,574 | INFO     | DrowsinessMonitor | expression_analyzer.py:32 | ExpressionAnalyzer calibrated baselines set: smile=0.0050, raise=0.1774, knit=0.1985
+2026-12-03 10:34:19,576 | INFO     | DrowsinessMonitor | calibration.py:143 | Adaptive Calibration finished. Calibrated Thresholds: {'ear_threshold': 0.2126, 'mar_threshold': 0.45, 'pitch_offset': 42.56, 'yaw_offset': 6.22, 'smile_baseline': 0.005, 'brow_raise_baseline': 0.1774, 'brow_knit_baseline': 0.1985}
+2026-12-03 10:34:23,803 | INFO     | DrowsinessMonitor | distraction_detector.py:216 | DISTRACTION DETECTED: Looking Away (Looking Right)
+2026-12-03 10:35:10,917 | INFO     | DrowsinessMonitor | distraction_detector.py:216 | DISTRACTION DETECTED: Talking / Speech Detected
+2026-12-03 10:35:19,069 | INFO     | DrowsinessMonitor | distraction_detector.py:261 | YAWN DETECTED!
+2026-12-03 10:37:17,832 | INFO     | DrowsinessMonitor | mic_detector.py:122 | Microphone voice detector stopped.
+2026-12-03 10:37:17,862 | INFO     | DrowsinessMonitor | mic_detector.py:122 | Microphone voice detector stopped.
+2026-12-03 10:37:29,330 | INFO     | DrowsinessMonitor | mic_detector.py:75 | Microphone voice detector started.
+2026-12-03 10:37:56,777 | INFO     | DrowsinessMonitor | distraction_detector.py:261 | YAWN DETECTED!
+2026-12-03 10:38:04,796 | INFO     | DrowsinessMonitor | mic_detector.py:122 | Microphone voice detector stopped.
+2026-12-03 10:38:05,100 | INFO     | DrowsinessMonitor | mic_detector.py:122 | Microphone voice detector stopped.
+2026-12-03 10:39:55,193 | INFO     | DrowsinessMonitor | mic_detector.py:122 | Microphone voice detector stopped.
+2026-12-03 10:40:08,723 | INFO     | DrowsinessMonitor | mic_detector.py:122 | Microphone voice detector stopped.
+2026-12-03 10:40:22,610 | INFO     | DrowsinessMonitor | mic_detector.py:75 | Microphone voice detector started.
+2026-12-03 10:41:17,528 | INFO     | DrowsinessMonitor | mic_detector.py:122 | Microphone voice detector stopped.
+2026-12-03 10:41:18,349 | INFO     | DrowsinessMonitor | mic_detector.py:122 | Microphone voice detector stopped.
+2026-12-03 10:47:11,576 | WARNING  | DrowsinessMonitor | drowsiness_detector.py:129 | DROWSINESS DETECTED!
+2026-12-03 10:47:11,582 | WARNING  | DrowsinessMonitor | drowsiness_detector.py:129 | DROWSINESS DETECTED!
+2026-12-03 10:47:15,524 | INFO     | DrowsinessMonitor | distraction_detector.py:261 | YAWN DETECTED!
+2026-12-03 10:47:15,528 | WARNING  | DrowsinessMonitor | drowsiness_detector.py:129 | DROWSINESS DETECTED!
+2026-12-03 10:47:17,254 | INFO     | DrowsinessMonitor | expression_analyzer.py:32 | ExpressionAnalyzer calibrated baselines set: smile=-0.0200, raise=0.2000, knit=0.2100
+2026-12-03 10:47:17,256 | WARNING  | DrowsinessMonitor | drowsiness_detector.py:129 | DROWSINESS DETECTED!
+2026-12-03 10:50:10,081 | INFO     | DrowsinessMonitor | exporter.py:50 | Initialized CSV Report: C:\Users\clovi\OneDrive\Desktop\heedful-application\reports\session_report_20261203_105010.csv
+2026-12-03 10:50:10,113 | WARNING  | DrowsinessMonitor | exporter.py:127 | Saved Drowsy Screenshot: C:\Users\clovi\OneDrive\Desktop\heedful-application\reports/screenshots\drowsy_alert_20261203_105010_0831.jpg

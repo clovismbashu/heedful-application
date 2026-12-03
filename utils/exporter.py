@@ -120,7 +120,10 @@ class SessionExporter:
             timestamp_str = datetime.datetime.now().strftime("%Y%m%d_%H%M%S_%f")[:20]
             filename = f"drowsy_alert_{timestamp_str}.jpg"
             filepath = os.path.join(SCREENSHOTS_DIR, filename)
-            cv2.imwrite(filepath, frame)
+            os.makedirs(SCREENSHOTS_DIR, exist_ok=True)
+            if not cv2.imwrite(filepath, frame):
+                logger.error(f"cv2.imwrite failed to save screenshot: {filepath}")
+                return ""
             logger.warning(f"Saved Drowsy Screenshot: {filepath}")
             return filepath
         except Exception as e:
