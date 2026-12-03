@@ -57,3 +57,37 @@
 2026-11-12 19:29:44,611 | INFO     | DrowsinessMonitor | mic_detector.py:122 | Microphone voice detector stopped.
 2026-11-14 20:43:01,591 | INFO     | DrowsinessMonitor | exporter.py:50 | Initialized CSV Report: C:\Users\clovi\OneDrive\Desktop\Student-Drowsiness-Detection-System-main\reports\session_report_20261114_204301.csv
 2026-11-14 20:43:01,639 | INFO     | DrowsinessMonitor | mic_detector.py:122 | Microphone voice detector stopped.
+2026-11-24 13:37:54,738 | INFO     | DrowsinessMonitor | exporter.py:50 | Initialized CSV Report: C:\Users\clovi\OneDrive\Desktop\heedful-application\reports\session_report_20261124_133754.csv
+2026-11-24 13:37:54,772 | INFO     | DrowsinessMonitor | mic_detector.py:122 | Microphone voice detector stopped.
+2026-11-24 13:39:46,820 | INFO     | DrowsinessMonitor | mic_detector.py:122 | Microphone voice detector stopped.
+2026-11-24 13:39:50,406 | INFO     | DrowsinessMonitor | mic_detector.py:122 | Microphone voice detector stopped.
+2026-11-24 13:39:52,842 | INFO     | DrowsinessMonitor | calibration.py:54 | Adaptive Calibration started.
+2026-11-24 13:39:52,847 | INFO     | DrowsinessMonitor | mic_detector.py:75 | Microphone voice detector started.
+2026-11-24 13:39:57,043 | INFO     | DrowsinessMonitor | distraction_detector.py:216 | DISTRACTION DETECTED: Face Not Found
+2026-11-24 13:40:21,991 | INFO     | DrowsinessMonitor | expression_analyzer.py:32 | ExpressionAnalyzer calibrated baselines set: smile=0.0194, raise=0.2051, knit=0.2276
+2026-11-24 13:40:21,993 | INFO     | DrowsinessMonitor | calibration.py:143 | Adaptive Calibration finished. Calibrated Thresholds: {'ear_threshold': 0.2274, 'mar_threshold': 0.45, 'pitch_offset': -174.03, 'yaw_offset': -19.11, 'smile_baseline': 0.0194, 'brow_raise_baseline': 0.2051, 'brow_knit_baseline': 0.2276}
+2026-11-24 13:40:36,731 | INFO     | DrowsinessMonitor | distraction_detector.py:216 | DISTRACTION DETECTED: Face Not Found
+2026-11-24 13:41:20,140 | INFO     | DrowsinessMonitor | distraction_detector.py:216 | DISTRACTION DETECTED: Looking Away (Looking Right)
+2026-11-24 13:42:44,194 | INFO     | DrowsinessMonitor | distraction_detector.py:261 | YAWN DETECTED!
+2026-11-24 13:42:55,158 | INFO     | DrowsinessMonitor | distraction_detector.py:261 | YAWN DETECTED!
+2026-11-24 13:43:04,018 | INFO     | DrowsinessMonitor | distraction_detector.py:216 | DISTRACTION DETECTED: Looking Away (Looking Right)
+2026-11-24 13:43:13,643 | INFO     | DrowsinessMonitor | distraction_detector.py:261 | YAWN DETECTED!
+2026-11-24 13:43:21,994 | INFO     | DrowsinessMonitor | distraction_detector.py:261 | YAWN DETECTED!
+2026-11-24 13:46:31,098 | INFO     | DrowsinessMonitor | mic_detector.py:122 | Microphone voice detector stopped.
+2026-11-24 13:46:31,127 | INFO     | DrowsinessMonitor | mic_detector.py:122 | Microphone voice detector stopped.
+2026-11-26 09:24:24,021 | INFO     | DrowsinessMonitor | exporter.py:50 | Initialized CSV Report: C:\Users\clovi\OneDrive\Desktop\heedful-application\reports\session_report_20261126_092424.csv
+2026-11-26 09:24:24,061 | INFO     | DrowsinessMonitor | mic_detector.py:122 | Microphone voice detector stopped.
+2026-11-26 09:26:47,464 | INFO     | DrowsinessMonitor | calibration.py:54 | Adaptive Calibration started.
+2026-11-26 09:26:47,501 | INFO     | DrowsinessMonitor | mic_detector.py:75 | Microphone voice detector started.
+2026-11-26 09:26:52,643 | INFO     | DrowsinessMonitor | distraction_detector.py:216 | DISTRACTION DETECTED: Multiple Faces Detected (Collusion)
+2026-11-26 09:26:57,700 | INFO     | DrowsinessMonitor | expression_analyzer.py:32 | ExpressionAnalyzer calibrated baselines set: smile=-0.0078, raise=0.1730, knit=0.1960
+2026-11-26 09:26:57,701 | INFO     | DrowsinessMonitor | calibration.py:143 | Adaptive Calibration finished. Calibrated Thresholds: {'ear_threshold': 0.2229, 'mar_threshold': 0.45, 'pitch_offset': 172.65, 'yaw_offset': 26.27, 'smile_baseline': -0.0078, 'brow_raise_baseline': 0.173, 'brow_knit_baseline': 0.196}
+2026-11-26 09:27:25,443 | INFO     | DrowsinessMonitor | distraction_detector.py:216 | DISTRACTION DETECTED: Playing / Fidgeting
+2026-11-26 09:27:41,385 | INFO     | DrowsinessMonitor | distraction_detector.py:261 | YAWN DETECTED!
+2026-11-26 09:27:51,651 | WARNING  | DrowsinessMonitor | drowsiness_detector.py:121 | DROWSINESS DETECTED!
+2026-11-26 09:27:51,717 | WARNING  | DrowsinessMonitor | exporter.py:124 | Saved Drowsy Screenshot: C:\Users\clovi\OneDrive\Desktop\heedful-application\reports/screenshots\drowsy_alert_20261126_092751_6542.jpg
+2026-11-26 09:27:56,134 | WARNING  | DrowsinessMonitor | drowsiness_detector.py:121 | DROWSINESS DETECTED!
+2026-11-26 09:27:56,179 | WARNING  | DrowsinessMonitor | exporter.py:124 | Saved Drowsy Screenshot: C:\Users\clovi\OneDrive\Desktop\heedful-application\reports/screenshots\drowsy_alert_20261126_092756_1358.jpg
+2026-11-26 09:28:16,544 | INFO     | DrowsinessMonitor | distraction_detector.py:216 | DISTRACTION DETECTED: Playing / Fidgeting
+2026-11-26 09:29:03,044 | INFO     | DrowsinessMonitor | mic_detector.py:122 | Microphone voice detector stopped.
+2026-11-26 09:29:03,067 | INFO     | DrowsinessMonitor | mic_detector.py:122 | Microphone voice detector stopped.
